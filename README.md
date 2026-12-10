@@ -7,7 +7,7 @@
   <a href="https://arxiv.org/abs/2608.19227">
     <img src="https://img.shields.io/badge/arXiv-2608.19227-B31B1B?logo=arxiv&logoColor=white" alt="arXiv paper" />
   </a>
-  <a href="https://arthurzhang02.github.io/m3-market-microstructure/">
+  <a href="https://arthurzhang02.github.io/m3-microstructure/">
     <img src="https://img.shields.io/badge/Project-Homepage-0A66C2?logo=githubpages&logoColor=white" alt="Project homepage" />
   </a>
   <a href="https://github.com/ArthurZhang02/m3-microstructure">
