@@ -10,7 +10,7 @@
   <a href="https://arthurzhang02.github.io/m3-market-microstructure/">
     <img src="https://img.shields.io/badge/Project-Homepage-0A66C2?logo=githubpages&logoColor=white" alt="Project homepage" />
   </a>
-  <a href="https://github.com/ArthurZhang02/m3-market-microstructure">
+  <a href="https://github.com/ArthurZhang02/m3-microstructure">
     <img src="https://img.shields.io/badge/Code-GitHub-181717?logo=github&amp;logoColor=white" alt="GitHub repository" />
   </a>
   <a href="https://huggingface.co/Arthur210/M3-market-microstructure">
